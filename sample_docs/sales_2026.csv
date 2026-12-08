@@ -1,0 +1,13 @@
+month,region,product,units,revenue
+Jan,South,Laptop,120,7200000
+Jan,North,Laptop,95,5700000
+Jan,South,Phone,300,4500000
+Feb,North,Phone,280,4200000
+Feb,South,Laptop,140,8400000
+Feb,West,Tablet,80,2000000
+Mar,West,Laptop,110,6600000
+Mar,North,Tablet,60,1500000
+Mar,South,Phone,350,5250000
+Apr,West,Phone,200,3000000
+Apr,North,Laptop,130,7800000
+Apr,South,Tablet,90,2250000

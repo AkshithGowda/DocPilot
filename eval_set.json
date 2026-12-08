@@ -1,0 +1,14 @@
+[
+  {"question": "How many days of paid annual leave do employees get?", "expected_text": "24 days of paid annual leave"},
+  {"question": "How much unused leave can be carried forward?", "expected_text": "carried forward"},
+  {"question": "When is a medical certificate needed?", "expected_text": "medical certificate"},
+  {"question": "How long is paternity leave?", "expected_text": "Paternity leave is 10 working days"},
+  {"question": "Can I work from home?", "expected_text": "work from home up to 2 days"},
+  {"question": "What is the daily meal limit on business trips?", "expected_text": "INR 1,500 per day"},
+  {"question": "Who approves big expense claims?", "expected_text": "department head"},
+  {"question": "How fast must a data breach be reported?", "expected_text": "within 24 hours"},
+  {"question": "When are performance reviews held?", "expected_text": "April and October"},
+  {"question": "Who is eligible for the bonus?", "expected_text": "eligible for the annual bonus"},
+  {"question": "What is the notice period?", "expected_text": "notice period is 60 days"},
+  {"question": "How long is probation?", "expected_text": "Probation lasts 6 months"}
+]
